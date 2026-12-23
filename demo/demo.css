@@ -1,0 +1,149 @@
+/* Shared by the demo page. Project specific styles are in index.html. */
+:root {
+  --bg: #faf8f4;
+  --panel: #ffffff;
+  --ink: #22201d;
+  --soft: #6d675f;
+  --line: #e2dcd2;
+  --accent: #22201d;
+  --on-accent: #ffffff;
+  --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 1rem/1.5 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1.75rem 1rem 3rem;
+}
+
+h1 {
+  margin: 0 0 0.35rem;
+  font: 600 1.9rem/1.15 var(--serif);
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  margin: 2rem 0 0.6rem;
+  font: 600 1.15rem/1.3 var(--serif);
+}
+
+.lede {
+  max-width: 34rem;
+  margin: 0 0 1.5rem;
+  color: var(--soft);
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.primary {
+  padding: 0.6rem 1.1rem;
+  border: 0;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+
+.plain {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+input[type='text'],
+input[type='number'],
+input[type='search'],
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+input[type='range'],
+input[type='checkbox'] {
+  accent-color: var(--accent);
+}
+
+label {
+  font-size: 0.875rem;
+  color: var(--soft);
+}
+
+.panel {
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.status {
+  min-height: 1.5rem;
+  margin: 0.75rem 0;
+  font-size: 0.9375rem;
+  color: var(--soft);
+}
+
+.status.bad {
+  color: #a4402f;
+}
+
+footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.875rem;
+  color: var(--soft);
+}

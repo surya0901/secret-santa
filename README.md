@@ -1,5 +1,7 @@
 # Secret Santa
 
+**[Live demo](https://surya0901.github.io/secret-santa/)** Runs this repository's own Python in the browser with [Pyodide](https://pyodide.org).
+
 Draws Secret Santa names for a group and emails each person their match, without the organiser having to see the pairs.
 
 ```
